@@ -1,0 +1,3 @@
+juan,admin,Bienvenido administrador juan
+pepe,user,Bienvenido usuario pepe
+rogelio,rojas,Bienvenido usuario rogelio

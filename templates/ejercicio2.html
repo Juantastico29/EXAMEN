@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Ejercicio 2 – Login</h2>
+
+<form action="/procesar2" method="POST">
+    <label>Usuario:</label><br>
+    <input type="text" name="usuario" required><br><br>
+
+    <label>Contraseña:</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <button type="submit">Ingresar</button>
+</form>
+{% endblock %}
